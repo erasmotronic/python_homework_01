@@ -1,0 +1,2 @@
+[tool.commitizen]
+signing_key = "9DD214B682075FF7"
